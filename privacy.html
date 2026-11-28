@@ -28,8 +28,8 @@
     <h2>Türkçe</h2>
     <p>
       Bu politika, naVoge Android uygulamasının hangi verileri işlediğini ve nasıl koruduğunu
-      açıklar. Uygulama hesap oluşturmanızı istemez; reklam ağı, analiz veya çökme raporu
-      SDK'sı içermez.
+      açıklar. Uygulama hesap oluşturmanızı istemez; reklam ağı veya çökme raporu SDK'sı
+      içermez. Yalnızca anonim kullanım istatistikleri için Firebase Analytics kullanılır (aşağıda).
     </p>
 
     <h3>1. İşlenen veriler</h3>
@@ -56,6 +56,11 @@
         <td>Cihazda; saklanmaz</td>
       </tr>
       <tr>
+        <td>Kullanım istatistikleri (Firebase)</td>
+        <td>Uygulama açılışı, rota/navigasyon/kayıt olayları, cihaz ve uygulama sürümü, IP'den türetilen yaklaşık konum</td>
+        <td>Google Firebase'e gönderilir; kimliğinizle ilişkilendirilmez</td>
+      </tr>
+      <tr>
         <td>Kaydedilen sürüşler</td>
         <td>Geçmiş rotalar, harita, grafikler, dışa aktarma</td>
         <td>Cihazda (uygulama özel klasörü)</td>
@@ -70,6 +75,12 @@
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.
       Konum/rota bilgileri bu hizmetlere yalnızca isteğin çalışması için gönderilir; tarafımızca
       sunucuda saklanmaz.
+    </p>
+    <p>
+      Kullanım istatistikleri için <strong>Google Firebase Analytics</strong> kullanılır.
+      Toplanan veriler anonimdir (reklam kimliği kullanılmaz), Google'ın gizlilik politikasına
+      tabidir: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>.
+      Toplamayı durdurmak için uygulamayı kaldırmanız yeterlidir.
     </p>
 
     <h3>3. Saklama ve silme</h3>

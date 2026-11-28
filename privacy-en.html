@@ -26,7 +26,8 @@
 
   <p>
     This policy explains what data the naVoge Android app processes and how it is protected.
-    The app requires no account and contains no advertising, analytics or crash-reporting SDKs.
+    The app requires no account and contains no advertising or crash-reporting SDKs.
+    Anonymous usage statistics are collected with Firebase Analytics (see below).
   </p>
 
   <h3>1. Data we process</h3>
@@ -36,6 +37,7 @@
     <tr><td>Motor data over Bluetooth</td><td>Speed, RPM, temperature, fuel, voltage, odometer (SR3 device)</td><td>On device</td></tr>
     <tr><td>Route &amp; search queries</td><td>Routing, geocoding and snap-to-road via Google Maps Platform</td><td>Sent to Google over HTTPS</td></tr>
     <tr><td>Media notification access</td><td>Show track/artist in the mini player</td><td>On device; never stored</td></tr>
+    <tr><td>Usage analytics (Firebase)</td><td>App opens, route/navigation/recording events, device and app version, approximate location derived from IP</td><td>Sent to Google Firebase; not linked to your identity</td></tr>
     <tr><td>Recorded rides</td><td>History, map, charts, export</td><td>On device (app-private storage)</td></tr>
   </table>
 
@@ -45,6 +47,12 @@
     (Routes API, Geocoding API, Roads API, Maps SDK for Android), subject to Google's privacy
     policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.
     Location and route data is sent only to perform the request and is not stored on our servers.
+  </p>
+  <p>
+    Anonymous usage statistics are collected with <strong>Google Firebase Analytics</strong>
+    (no advertising identifier). Processing is subject to Google's privacy policy:
+    <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>.
+    You can stop collection by uninstalling the app.
   </p>
 
   <h3>3. Retention &amp; deletion</h3>

@@ -10,6 +10,8 @@ Uygulama: **naVoge** (`com.riderlab.navoge`)
 | Bluetooth cihaz bilgisi | Evet (yerel) | Hayır | Uygulama işlevi (SR3 bağlantısı) | Zorunlu |
 | Uygulama içi arama/rota sorguları | Evet | Evet (Google Maps Platform) | Uygulama işlevi | Zorunlu |
 | Medya bilgisi (parça/sanatçı) | Hayır (sadece gösterim) | Hayır | — | İsteğe bağlı izin |
+| Uygulama etkinliği (Firebase Analytics) | Evet | Evet (Google) | Analitik | Otomatik |
+| Cihaz kimlikleri (Firebase App Instance ID) | Evet | Evet (Google) | Analitik | Otomatik |
 
 \* Rota/adres sorguları Google Maps Platform'a HTTPS ile gönderilir; bu "paylaşım" olarak
 işaretlenebilir (Google işleyici). Sunucumuzda saklanmaz.
@@ -20,7 +22,8 @@ işaretlenebilir (Google işleyici). Sunucumuzda saklanmaz.
 - Hesap yok → "Hesap silme" formu gerekmez
 
 ## Diğer beyanlar
-- Reklam yok, analiz yok, üçüncü taraf reklam SDK'sı yok
+- Reklam yok, üçüncü taraf reklam SDK'sı yok
+- Firebase Analytics var (anonim kullanım istatistikleri; reklam kimliği kullanılmaz)
 - Çocuklara yönelik değil (18+)
 - Veri silme: uygulama içinden kayıt silme + uygulamayı kaldırma
 
