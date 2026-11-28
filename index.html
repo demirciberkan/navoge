@@ -16,7 +16,7 @@
     <nav>
       <a href="privacy.html">Gizlilik</a>
       <a href="terms.html">Koşullar</a>
-      <a href="index-en.html">EN</a>
+      <a href="index-en.html" data-lang="en">EN</a>
       <a href="mailto:demirciberkan@gmail.com">İletişim</a>
     </nav>
   </header>
@@ -67,5 +67,28 @@
     © 2026 naVoge · <a href="mailto:demirciberkan@gmail.com">demirciberkan@gmail.com</a>
   </footer>
 </div>
+
+<script>
+(function () {
+  var KEY = 'navoge_lang';
+  var sys = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  var pageLang = document.documentElement.lang || 'tr';
+  var target = saved || (sys.indexOf('tr') === 0 ? 'tr' : 'en');
+
+  // follow the system language unless the visitor picked one explicitly
+  if (!saved && target !== pageLang) {
+    location.replace(target === 'en' ? 'index-en.html' : 'index.html');
+    return;
+  }
+
+  document.querySelectorAll('[data-lang]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      try { localStorage.setItem(KEY, el.getAttribute('data-lang')); } catch (e) {}
+    });
+  });
+})();
+</script>
 </body>
 </html>
